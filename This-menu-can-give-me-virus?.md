@@ -15,5 +15,5 @@ _(it's been run a million times on my computer and my computer is still alive :D
 ![error message](https://cdn.discordapp.com/attachments/703756917465546752/899039411990323210/unknown.png)\
 _(THE EXAMPLE OF THIS IMAGE WAS THE BATCH INSTALLER)_
 
-The problem is that this Patch doesn't have a valid virtual signature _(or better :sparkles: **we don't** :sparkles:)_
+The problem is that this Batch doesn't have a valid virtual signature _(or better :sparkles: **we don't** :sparkles:)_
 by doing so giving these errors we can guarantee that this is not a virus or a malicious program
