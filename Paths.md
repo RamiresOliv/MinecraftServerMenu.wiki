@@ -24,4 +24,3 @@
  - <a href="https://gabrielramires.github.io/MinecraftServerMenu/WebSiteStorage/JavaScript">WebSiteStorage/JavaScript</a> Page
  - <a href="https://gabrielramires.github.io/MinecraftServerMenu/WebSiteStorage/Images">WebSiteStorage/Images</a> Page
  - <a href="https://gabrielramires.github.io/MinecraftServerMenu/WebSiteStorage/Downloads">WebSiteStorage/Downloads</a> Page
- - <a href="https://gabrielramires.github.io/MinecraftServerMenu/License_Page">MIT License</a>
